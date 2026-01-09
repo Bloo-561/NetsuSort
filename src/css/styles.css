@@ -111,8 +111,8 @@ body {
 }
 
 .sorter > .image {
-  width: 120px;
-  height: 180px;
+  width: 256px;
+  height: 256px;
   margin: auto;
   grid-row: 1 / 7;
   cursor: pointer;
