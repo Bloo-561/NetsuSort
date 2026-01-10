@@ -200,6 +200,16 @@ dataSet[dataSetVersion].options = [
         "tooltip": "Characters affiliated with Class VII"
       },
       {
+        "name": "Class I-II",
+        "key": "Class I-II",
+        "tooltip": "Characters affiliated with Class I-II"
+      },
+      {
+        "name": "Class III-IV",
+        "key": "Class III-IV",
+        "tooltip": "Characters affiliated with Class III-IV"
+      },
+      {
         "name": "Cross Family",
         "key": "Cross Family",
         "tooltip": "Characters affiliated with Cross Family"
@@ -228,11 +238,6 @@ dataSet[dataSetVersion].options = [
         "name": "Eternity",
         "key": "Eternity",
         "tooltip": "Characters affiliated with Eternity"
-      },
-      {
-        "name": "FOOLS",
-        "key": "FOOLS",
-        "tooltip": "Characters affiliated with FOOLS"
       },
       {
         "name": "Fools",
@@ -398,16 +403,6 @@ dataSet[dataSetVersion].options = [
         "name": "Witch",
         "key": "Witch",
         "tooltip": "Characters affiliated with Witch"
-      },
-      {
-        "name": "Witch Ally",
-        "key": "Witch Ally",
-        "tooltip": "Characters affiliated with Witch Ally"
-      },
-      {
-        "name": "Witch of Origin",
-        "key": "Witch of Origin",
-        "tooltip": "Characters affiliated with Witch of Origin"
       }
     ]
   },
@@ -755,7 +750,7 @@ dataSet[dataSetVersion].characterData = [
         "Axe"
       ],
       "affiliation": [
-        "FOOLS",
+        "Fools",
         "Jaeger"
       ],
       "age": [
@@ -777,7 +772,7 @@ dataSet[dataSetVersion].characterData = [
         "Blade"
       ],
       "affiliation": [
-        "FOOLS",
+        "Fools",
         "Prophetic Arms"
       ],
       "age": [
@@ -799,7 +794,7 @@ dataSet[dataSetVersion].characterData = [
         "Blade"
       ],
       "affiliation": [
-        "FOOLS",
+        "Fools",
         "Septian Church"
       ],
       "age": [
@@ -821,7 +816,7 @@ dataSet[dataSetVersion].characterData = [
         "N/A"
       ],
       "affiliation": [
-        "FOOLS",
+        "Fools",
         "Khemia Corp"
       ],
       "age": [
@@ -843,7 +838,7 @@ dataSet[dataSetVersion].characterData = [
         "Magic"
       ],
       "affiliation": [
-        "FOOLS"
+        "Fools"
       ],
       "age": [
         "10"
@@ -864,7 +859,7 @@ dataSet[dataSetVersion].characterData = [
         "Blade"
       ],
       "affiliation": [
-        "FOOLS"
+        "Fools"
       ],
       "age": [
         "17"
@@ -1042,7 +1037,8 @@ dataSet[dataSetVersion].characterData = [
       ],
       "affiliation": [
         "Thors",
-        "Four Great Houses"
+        "Four Great Houses",
+        "Class I-II"
       ],
       "age": [
         "17"
@@ -1064,7 +1060,8 @@ dataSet[dataSetVersion].characterData = [
       ],
       "affiliation": [
         "Thors",
-        "Four Great Houses"
+        "Four Great Houses",
+        "Class I-II"
       ],
       "age": [
         "16"
@@ -1086,7 +1083,8 @@ dataSet[dataSetVersion].characterData = [
       ],
       "affiliation": [
         "Thors",
-        "Four Great Houses"
+        "Four Great Houses",
+        "Class I-II"
       ],
       "age": [
         "18"
@@ -1108,7 +1106,8 @@ dataSet[dataSetVersion].characterData = [
       ],
       "affiliation": [
         "Thors",
-        "Cross Family"
+        "Cross Family",
+        "Class I-II"
       ],
       "age": [
         "16"
@@ -1129,7 +1128,8 @@ dataSet[dataSetVersion].characterData = [
         "N/A"
       ],
       "affiliation": [
-        "Thors"
+        "Thors",
+        "Class I-II"
       ],
       "age": [
         "18"
@@ -1150,7 +1150,8 @@ dataSet[dataSetVersion].characterData = [
         "N/A"
       ],
       "affiliation": [
-        "Thors"
+        "Thors",
+        "Class I-II"
       ],
       "age": [
         "19"
@@ -1171,7 +1172,8 @@ dataSet[dataSetVersion].characterData = [
         "N/A"
       ],
       "affiliation": [
-        "Thors"
+        "Thors",
+        "Class I-II"
       ],
       "age": [
         "18"
@@ -1192,7 +1194,8 @@ dataSet[dataSetVersion].characterData = [
         "N/A"
       ],
       "affiliation": [
-        "Thors"
+        "Thors",
+        "Class I-II"
       ],
       "age": [
         "17"
@@ -1213,7 +1216,8 @@ dataSet[dataSetVersion].characterData = [
         "Fists"
       ],
       "affiliation": [
-        "Thors"
+        "Thors",
+        "Class I-II"
       ],
       "age": [
         "18"
@@ -1234,7 +1238,8 @@ dataSet[dataSetVersion].characterData = [
         "Orbal"
       ],
       "affiliation": [
-        "Thors"
+        "Thors",
+        "Class I-II"
       ],
       "age": [
         "18"
@@ -1255,7 +1260,8 @@ dataSet[dataSetVersion].characterData = [
         "Rapier"
       ],
       "affiliation": [
-        "Thors"
+        "Thors",
+        "Class I-II"
       ],
       "age": [
         "17"
@@ -1276,7 +1282,8 @@ dataSet[dataSetVersion].characterData = [
         "Orbal"
       ],
       "affiliation": [
-        "Thors"
+        "Thors",
+        "Class I-II"
       ],
       "age": [
         "17"
@@ -1298,7 +1305,8 @@ dataSet[dataSetVersion].characterData = [
         "Gun"
       ],
       "affiliation": [
-        "Thors"
+        "Thors",
+        "Class III-IV"
       ],
       "age": [
         "18"
@@ -1319,7 +1327,8 @@ dataSet[dataSetVersion].characterData = [
         "N/A"
       ],
       "affiliation": [
-        "Thors"
+        "Thors",
+        "Class III-IV"
       ],
       "age": [
         "18"
@@ -1340,7 +1349,8 @@ dataSet[dataSetVersion].characterData = [
         "Blade"
       ],
       "affiliation": [
-        "Thors"
+        "Thors",
+        "Class III-IV"
       ],
       "age": [
         "17"
@@ -1361,7 +1371,8 @@ dataSet[dataSetVersion].characterData = [
         "N/A"
       ],
       "affiliation": [
-        "Thors"
+        "Thors",
+        "Class III-IV"
       ],
       "age": [
         "16"
@@ -1382,7 +1393,8 @@ dataSet[dataSetVersion].characterData = [
         "Fists"
       ],
       "affiliation": [
-        "Thors"
+        "Thors",
+        "Class III-IV"
       ],
       "age": [
         "18"
@@ -1403,7 +1415,8 @@ dataSet[dataSetVersion].characterData = [
         "N/A"
       ],
       "affiliation": [
-        "Thors"
+        "Thors",
+        "Class III-IV"
       ],
       "age": [
         "17"
@@ -1424,7 +1437,8 @@ dataSet[dataSetVersion].characterData = [
         "N/A"
       ],
       "affiliation": [
-        "Thors"
+        "Thors",
+        "Class III-IV"
       ],
       "age": [
         "17"
@@ -1445,7 +1459,8 @@ dataSet[dataSetVersion].characterData = [
         "Camera"
       ],
       "affiliation": [
-        "Thors"
+        "Thors",
+        "Class III-IV"
       ],
       "age": [
         "17"
@@ -1467,7 +1482,8 @@ dataSet[dataSetVersion].characterData = [
       ],
       "affiliation": [
         "Thors",
-        "Khemia Corp"
+        "Khemia Corp",
+        "Class III-IV"
       ],
       "age": [
         "18"
@@ -1488,7 +1504,8 @@ dataSet[dataSetVersion].characterData = [
         "N/A"
       ],
       "affiliation": [
-        "Thors"
+        "Thors",
+        "Class III-IV"
       ],
       "age": [
         "17"
@@ -1509,7 +1526,8 @@ dataSet[dataSetVersion].characterData = [
         "N/A"
       ],
       "affiliation": [
-        "Thors"
+        "Thors",
+        "Class III-IV"
       ],
       "age": [
         "17"
@@ -1532,7 +1550,8 @@ dataSet[dataSetVersion].characterData = [
       "affiliation": [
         "Thors",
         "Gralsritter",
-        "Septian Church"
+        "Septian Church",
+        "Class III-IV"
       ],
       "age": [
         "33"
@@ -1554,7 +1573,8 @@ dataSet[dataSetVersion].characterData = [
       ],
       "affiliation": [
         "Thors",
-        "Sales"
+        "Sales",
+        "Class III-IV"
       ],
       "age": [
         "17"
@@ -1575,7 +1595,8 @@ dataSet[dataSetVersion].characterData = [
         "Blade"
       ],
       "affiliation": [
-        "Thors"
+        "Thors",
+        "Class III-IV"
       ],
       "age": [
         "17"
@@ -2710,7 +2731,7 @@ dataSet[dataSetVersion].characterData = [
       ],
       "affiliation": [
         "Witch",
-        "Witch of Origin"
+        "Witch"
       ],
       "age": [
         "Unknown"
@@ -2732,7 +2753,7 @@ dataSet[dataSetVersion].characterData = [
       ],
       "affiliation": [
         "Witch",
-        "Witch of Origin",
+        "Witch",
         "Sales"
       ],
       "age": [
@@ -2755,7 +2776,7 @@ dataSet[dataSetVersion].characterData = [
       ],
       "affiliation": [
         "Witch",
-        "Witch of Origin"
+        "Witch"
       ],
       "age": [
         "Unknown"
@@ -2777,7 +2798,7 @@ dataSet[dataSetVersion].characterData = [
       ],
       "affiliation": [
         "Witch",
-        "Witch of Origin"
+        "Witch"
       ],
       "age": [
         "Unknown"
@@ -2799,7 +2820,7 @@ dataSet[dataSetVersion].characterData = [
       ],
       "affiliation": [
         "Witch",
-        "Witch of Origin"
+        "Witch"
       ],
       "age": [
         "Unknown"
@@ -2821,7 +2842,7 @@ dataSet[dataSetVersion].characterData = [
       ],
       "affiliation": [
         "Witch",
-        "Witch of Origin"
+        "Witch"
       ],
       "age": [
         "Unknown"
@@ -2842,7 +2863,7 @@ dataSet[dataSetVersion].characterData = [
         "Blade"
       ],
       "affiliation": [
-        "Witch Ally"
+        "Witch"
       ],
       "age": [
         "21"
@@ -2864,7 +2885,7 @@ dataSet[dataSetVersion].characterData = [
       ],
       "affiliation": [
         "Witch",
-        "Witch Ally"
+        "Witch"
       ],
       "age": [
         "Unknown"
@@ -4407,7 +4428,7 @@ dataSet[dataSetVersion].characterData = [
         "Magic"
       ],
       "affiliation": [
-        "FOOLS",
+        "Fools",
         "The World's Stage",
         "Witch"
       ],
