@@ -196,7 +196,7 @@ dataSet[dataSetVersion].options = [
       },
       {
         "name": "Class VII",
-        "key": "Class_VII",
+        "key": "Class VII",
         "tooltip": "Characters affiliated with Class VII"
       },
       {
