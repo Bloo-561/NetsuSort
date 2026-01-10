@@ -1,12 +1,6 @@
-@font-face {
-  font-family: 'humming';
-  src: url('../../Font/FOT-HummingStd-B.otf');
-}
-
 body {
-  font-family: 'humming', Arial, Helvetica, sans-serif;
-  font-size: 21px;
-  background: #f8e6e1;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
 }
 
 .container {
@@ -14,7 +8,6 @@ body {
   flex-flow: column nowrap;
   align-items: center;
   margin-top: 1em;
-
 }
 
 .progress {
@@ -48,21 +41,9 @@ body {
 .sorter {
   margin: 0px auto;
   display: grid;
-  grid-template-columns: 1fr minmax(max-content, 1fr) 1fr;
+  grid-template-columns: 120px 1fr 120px;
   grid-gap: 5px;
-  width: 50%;
-  padding: 15px;
-  background: rgb(233,230,221);
-  background: linear-gradient(180deg, 
-  rgba(250, 240, 235, 1) 0%, 
-  rgba(248, 230, 225, 1) 10%, 
-  rgba(248, 230, 225, 1) 90%, 
-  rgba(238, 210, 200, 1) 97%, 
-  rgba(225, 185, 175, 1) 99%);
-  border: 2px solid black;
-  border-radius: 10px;
-  z-index: 1;
-  box-shadow: 0px 3px 4px;
+  width: 420px;
 }
 
 .button {
@@ -71,77 +52,18 @@ body {
   padding: 10%;
   grid-column: 2 / 3;
   cursor: pointer;
-  background-color: #eed2c8;
-}
-
-.button:before {
-  box-shadow: 1px 1px 2px 1px rgba(0, 0, 0, 0.2);
-}
-
-.button:hover {
-    box-shadow: inset 0 0 100px 100px rgba(255, 255, 255, 0.4);
 }
 
 .starting.start.button {
   grid-row: span 6;
-  position: relative;
-   background:
-  radial-gradient(ellipse 100% 50% at top, rgba(255, 255, 255, 1) 50%, rgba(255,196,94,255) 100%),
-  linear-gradient(rgba(255,219,150,255) 0%, rgba(250,193,90,255) 30%, rgba(250,193,90,255) 60%, rgba(250,193,90,255) 70%, rgba(229,157,42,255) 100%);
-  text-shadow: 0.75pt 1pt white;
-  border: 0;
-  border-radius: 25px;
 }
-
-.starting.start.button:before {
-  content: '';
-  position: absolute;
-  display: inline-block;
-  width: calc(100% + 8px);
-  height: calc(100% + 8px);
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  border: 3px solid black;
-  border-radius: 25px;
-  background:
-  linear-gradient(rgba(255, 245, 240, 1) 0%, rgba(250, 205, 190, 1) 70%, rgba(235, 160, 145, 1) 100%);
-  z-index: -1;
-}
-
 
 .starting.load.button {
   grid-row: span 3;
-  position: relative;
   display: none;
-  margin-top: 15px;
-  background:
-    radial-gradient(ellipse 100% 50% at top, rgba(255, 255, 255, 1) 50%, rgba(81, 76, 73, 0) 100%),
-    linear-gradient(rgba(248, 247, 238, 1) 0%, rgba(209, 203, 184, 1) 30%, rgba(209, 203, 184, 1) 60%, rgba(209, 203, 184, 1) 70%, rgba(230, 220, 189, 1) 100%);
-  text-shadow: 0.75pt 1pt white;
-  border: 0;
-  border-radius: 25px;
 }
 
-.starting.load.button:before {
-  content: '';
-  position: absolute;
-  display: inline-block;
-  width: calc(100% + 8px);
-  height: calc(100% + 8px);
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  border: 3px solid black;
-  border-radius: 25px;
-  background:
-    linear-gradient(rgba(248, 247, 238, 1) 0%, rgba(211, 206, 187, 1) 70%, rgba(156, 152, 140, 1) 100%);
-  z-index: -1;
-}
-
-.sorting.button,
-.sorting.button.tie,
-.finished.button {
+.sorting.button, .finished.button {
   grid-row: span 2;
   display: none;
 }
@@ -149,57 +71,28 @@ body {
 .loading.button {
   grid-row: span 6;
   display: none;
-  position: relative;
-   background:
-    radial-gradient(ellipse 100% 50% at top, rgba(255, 255, 255, 1) 50%, rgba(81, 76, 73, 0) 100%),
-    linear-gradient(rgba(248, 247, 238, 1) 0%, rgba(209, 203, 184, 1) 30%, rgba(209, 203, 184, 1) 60%, rgba(209, 203, 184, 1) 70%, rgba(230, 220, 189, 1) 100%);
-  text-shadow: 0.75pt 1pt white;
-  border: 3px solid black;
-  border-radius: 25px;
-  border: 0px;
-  margin: 15px;
-  /*maybe make this the same style as the sorter itself*/
 }
 
-.loading.button:before {
-  content: '';
-  position: absolute;
-  display: inline-block;
-  width: calc(100% + 8px);
-  height: calc(100% + 8px);
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  border: 3px solid black;
-  border-radius: 25px;
-  background:
-    linear-gradient(rgba(248, 247, 238, 1) 0%, rgba(211, 206, 187, 1) 70%, rgba(156, 152, 140, 1) 100%);
-  z-index: -1;
-}
-
-.loading.button>div {
+.loading.button > div {
   width: 25px;
   height: 25px;
   margin: 50px auto;
   background-color: #333;
 
-  border-radius: 100%;
+  border-radius: 100%;  
   -webkit-animation: sk-scaleout 1.0s infinite ease-in-out;
   animation: sk-scaleout 1.0s infinite ease-in-out;
 }
 
 /* Animation taken from: http://tobiasahlin.com/spinkit/ */
 
-.loading.button>span {
+.loading.button > span {
   margin: auto auto 20%;
   font-size: 0.7em;
 }
 
 @-webkit-keyframes sk-scaleout {
-  0% {
-    -webkit-transform: scale(0)
-  }
-
+  0% { -webkit-transform: scale(0) }
   100% {
     -webkit-transform: scale(1.0);
     opacity: 0;
@@ -207,19 +100,17 @@ body {
 }
 
 @keyframes sk-scaleout {
-  0% {
+  0% { 
     -webkit-transform: scale(0);
     transform: scale(0);
-  }
-
-  100% {
+  } 100% {
     -webkit-transform: scale(1.0);
     transform: scale(1.0);
     opacity: 0;
   }
 }
 
-.sorter>.image {
+.sorter > .image {
   width: 256px;
   height: 256px;
   margin: auto;
@@ -227,14 +118,13 @@ body {
   cursor: pointer;
 }
 
-.sorter>.text {
-  width: 100%;
+.sorter > .text {
+  width: 120px;
   height: 60px;
   display: none;
-  /*align-content: center;*/
 }
 
-.sorter>.text>p {
+.sorter > .text > p {
   margin: 0.5em 5px 0px;
   width: calc(100%-10px);
   text-align: center;
@@ -242,50 +132,14 @@ body {
   line-height: 1.5em;
 }
 
-.sorter>.tie,
-.undo,
-.save,
-.finished>.save,
-.getimg,
-.list {
-  position: relative;
-  display: inline-block;
-  border: 0px;
-  border-radius: 25px;
-  margin-top: 15px;
-  background:
-    radial-gradient(ellipse 100% 50% at top, rgba(255, 255, 255, 1) 50%, rgba(81, 76, 73, 0) 100%),
-    linear-gradient(rgba(248, 247, 238, 1) 0%, rgba(209, 203, 184, 1) 30%, rgba(209, 203, 184, 1) 60%, rgba(209, 203, 184, 1) 70%, rgba(230, 220, 189, 1) 100%);
-  text-shadow: 0.75pt 1pt white;
-}
-
-.sorter>.tie:before,
-.undo:before,
-.save:before,
-.finished>.save:before,
-.getimg:before,
-.list:before {
-  content: '';
-  position: absolute;
-  display: inline-block;
-  width: calc(100% + 8px);
-  height: calc(100% + 8px);
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  border: 3px solid black;
-  border-radius: 25px;
-  background:
-    linear-gradient(rgba(248, 247, 238, 1) 0%, rgba(211, 206, 187, 1) 70%, rgba(156, 152, 140, 1) 100%);
-  z-index: -1;
-}
-
-.sorter>.left {
+.sorter > .left {
   grid-column: 1 / 2;
+  border: 1px solid #000000;
 }
 
-.sorter>.right {
+.sorter > .right {
   grid-column: 3 / 4;
+  border: 1px solid #000000;
 }
 
 .options {
@@ -297,7 +151,7 @@ body {
   width: 450px;
 }
 
-.options>div {
+.options > div {
   font-size: 0.5625em;
 }
 
@@ -309,8 +163,7 @@ label:hover {
   color: #990000;
 }
 
-.options>.large.option,
-.options>hr {
+.options > .large.option, .options > hr {
   grid-column: span 3;
   text-align: center;
   width: 100%;
@@ -333,7 +186,7 @@ label:hover {
 }
 
 .results {
-  font-size: 0.5em;
+  font-size: 0.75em;
   display: flex;
   align-content: flex-start;
   width: 80%;
@@ -355,11 +208,9 @@ label:hover {
 }
 
 .result {
-  height: 2em;
+  height: 15px;
   margin-bottom: -1px;
   display: grid;
-  justify-content: center;
-  align-items: center;
   width: 211px;
   grid-template-columns: repeat(2, 1fr);
   border: 1px solid #000;
@@ -384,7 +235,7 @@ label:hover {
   color: #FFF;
 }
 
-.result>.left {
+.result > .left {
   width: 35px;
   padding: 1px 3px 1px 0.5em;
   grid-column: 1 / 2;
@@ -395,16 +246,16 @@ label:hover {
   position: relative;
 }
 
-.result.image>.left span {
+.result.image > .left span {
   position: absolute;
   top: 50%;
   right: 3px;
   margin-top: -0.375em;
 }
 
-.result>.right {
+.result > .right {
   width: 160px;
-  padding: 5px 0em;
+  padding: 1px 0em 1px 0em;
   grid-column: 2 / 3;
   border-left: 1px solid #000;
   text-align: center;

@@ -652,7 +652,7 @@ function populateOptions() {
     return `<div><label title="${tooltip?tooltip:name}"><input id="cb-${id}" type="checkbox" ${checked?'checked':''} ${disabled?'disabled':''}> ${name}</label></div>`;
   };
   const optInsertLarge = (name, id, tooltip, checked = true) => {
-    return `<div class="large option"><label title="${tooltip?tooltip:name}"><input id="cbgroup-${id}" type="checkbox" ${checked?'checked':''}> ${name}</label> <label class="clear-all-label"><input type="checkbox" class="clear-all-checkbox" data-group="${id}"> Clear All</label></div>`;
+    return `<div class="large option"><label title="${tooltip?tooltip:name}"><input id="cbgroup-${id}" type="checkbox" ${checked?'checked':''}> ${name}</label></div>`;
   };
 
   /** Clear out any previous options. */
@@ -678,26 +678,6 @@ function populateOptions() {
     } else {
       optList.insertAdjacentHTML('beforeend', optInsert(opt.name, opt.key, opt.tooltip, opt.checked));
     }
-  });
-  
-  // Add event listeners for the clear all checkboxes
-  document.querySelectorAll('.clear-all-checkbox').forEach(checkbox => {
-    checkbox.addEventListener('change', function() {
-      const groupKey = this.getAttribute('data-group');
-      const checkboxes = document.querySelectorAll(`input[id^="cb-${groupKey}-"]:not([disabled])`);
-      
-      if (this.checked) {
-        // Clear all checkboxes in this group
-        checkboxes.forEach(cb => {
-          cb.checked = false;
-        });
-        
-        // Uncheck the clear all checkbox immediately (makes it act like a button)
-        setTimeout(() => {
-          this.checked = false;
-        }, 50);
-      }
-    });
   });
 }
 

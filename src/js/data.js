@@ -20,5 +20,4 @@ let dataSetVersion = '';
 /**
  * Image root, will be appended to the start of every image URL.
  */
-// In your main data.js file
-imageRoot = "src/assets/charIcons/"; // or the correct path to your image folder
+const imageRoot = 'https://tohosort.frelia.my/src/assets/chars/';
