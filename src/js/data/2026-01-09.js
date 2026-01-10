@@ -25,7 +25,7 @@ dataSet[dataSetVersion].options = [
       },
       {
         "name": "Han Dynasty",
-        "key": "Han_Dynasty",
+        "key": "Han Dynasty",
         "tooltip": "Characters from Han Dynasty"
       },
       {
@@ -45,17 +45,17 @@ dataSet[dataSetVersion].options = [
       },
       {
         "name": "N/A",
-        "key": "N_A",
+        "key": "N/A",
         "tooltip": "Characters from N/A"
       },
       {
         "name": "Nord Highlands",
-        "key": "Nord_Highlands",
+        "key": "Nord Highlands",
         "tooltip": "Characters from Nord Highlands"
       },
       {
         "name": "North Ambria",
-        "key": "North_Ambria",
+        "key": "North Ambria",
         "tooltip": "Characters from North Ambria"
       },
       {
@@ -133,7 +133,7 @@ dataSet[dataSetVersion].options = [
       },
       {
         "name": "N/A",
-        "key": "N_A",
+        "key": "N/A",
         "tooltip": "Characters who use N/A"
       },
       {
@@ -186,7 +186,7 @@ dataSet[dataSetVersion].options = [
       },
       {
         "name": "Bracer Guild",
-        "key": "Bracer_Guild",
+        "key": "Bracer Guild",
         "tooltip": "Characters affiliated with Bracer Guild"
       },
       {
@@ -201,27 +201,27 @@ dataSet[dataSetVersion].options = [
       },
       {
         "name": "Cross Family",
-        "key": "Cross_Family",
+        "key": "Cross Family",
         "tooltip": "Characters affiliated with Cross Family"
       },
       {
         "name": "Crossbell Government",
-        "key": "Crossbell_Government",
+        "key": "Crossbell Government",
         "tooltip": "Characters affiliated with Crossbell Government"
       },
       {
         "name": "Crossbell Police",
-        "key": "Crossbell_Police",
+        "key": "Crossbell Police",
         "tooltip": "Characters affiliated with Crossbell Police"
       },
       {
         "name": "Epstein Foundation",
-        "key": "Epstein_Foundation",
+        "key": "Epstein Foundation",
         "tooltip": "Characters affiliated with Epstein Foundation"
       },
       {
         "name": "Erebonian Government",
-        "key": "Erebonian_Government",
+        "key": "Erebonian Government",
         "tooltip": "Characters affiliated with Erebonian Government"
       },
       {
@@ -241,7 +241,7 @@ dataSet[dataSetVersion].options = [
       },
       {
         "name": "Four Great Houses",
-        "key": "Four_Great_Houses",
+        "key": "Four Great Houses",
         "tooltip": "Characters affiliated with Four Great Houses"
       },
       {
@@ -256,7 +256,7 @@ dataSet[dataSetVersion].options = [
       },
       {
         "name": "Imperial Army",
-        "key": "Imperial_Army",
+        "key": "Imperial Army",
         "tooltip": "Characters affiliated with Imperial Army"
       },
       {
@@ -266,7 +266,7 @@ dataSet[dataSetVersion].options = [
       },
       {
         "name": "Intelligence Division",
-        "key": "Intelligence_Division",
+        "key": "Intelligence Division",
         "tooltip": "Characters affiliated with Intelligence Division"
       },
       {
@@ -286,17 +286,17 @@ dataSet[dataSetVersion].options = [
       },
       {
         "name": "Khemia Corp",
-        "key": "Khemia_Corp",
+        "key": "Khemia Corp",
         "tooltip": "Characters affiliated with Khemia Corp"
       },
       {
         "name": "Lance Family",
-        "key": "Lance_Family",
+        "key": "Lance Family",
         "tooltip": "Characters affiliated with Lance Family"
       },
       {
         "name": "Liberl News",
-        "key": "Liberl_News",
+        "key": "Liberl News",
         "tooltip": "Characters affiliated with Liberl News"
       },
       {
@@ -306,7 +306,7 @@ dataSet[dataSetVersion].options = [
       },
       {
         "name": "Nord Village",
-        "key": "Nord_Village",
+        "key": "Nord Village",
         "tooltip": "Characters affiliated with Nord Village"
       },
       {
@@ -321,12 +321,12 @@ dataSet[dataSetVersion].options = [
       },
       {
         "name": "Phantom Choir",
-        "key": "Phantom_Choir",
+        "key": "Phantom Choir",
         "tooltip": "Characters affiliated with Phantom Choir"
       },
       {
         "name": "Prophetic Arms",
-        "key": "Prophetic_Arms",
+        "key": "Prophetic Arms",
         "tooltip": "Characters affiliated with Prophetic Arms"
       },
       {
@@ -336,17 +336,17 @@ dataSet[dataSetVersion].options = [
       },
       {
         "name": "Richter Family",
-        "key": "Richter_Family",
+        "key": "Richter Family",
         "tooltip": "Characters affiliated with Richter Family"
       },
       {
         "name": "Rosenberg Studio",
-        "key": "Rosenberg_Studio",
+        "key": "Rosenberg Studio",
         "tooltip": "Characters affiliated with Rosenberg Studio"
       },
       {
         "name": "Royal Family",
-        "key": "Royal_Family",
+        "key": "Royal Family",
         "tooltip": "Characters affiliated with Royal Family"
       },
       {
@@ -356,7 +356,7 @@ dataSet[dataSetVersion].options = [
       },
       {
         "name": "Saint-Arkh",
-        "key": "Saint_Arkh",
+        "key": "Saint-Arkh",
         "tooltip": "Characters affiliated with Saint-Arkh"
       },
       {
@@ -366,17 +366,17 @@ dataSet[dataSetVersion].options = [
       },
       {
         "name": "Septian Church",
-        "key": "Septian_Church",
+        "key": "Septian Church",
         "tooltip": "Characters affiliated with Septian Church"
       },
       {
         "name": "St. Astraia",
-        "key": "St__Astraia",
+        "key": "St. Astraia",
         "tooltip": "Characters affiliated with St. Astraia"
       },
       {
         "name": "The World's Stage",
-        "key": "The_World_s_Stage",
+        "key": "The World's Stage",
         "tooltip": "Characters affiliated with The World's Stage"
       },
       {
@@ -391,7 +391,7 @@ dataSet[dataSetVersion].options = [
       },
       {
         "name": "Verne Company",
-        "key": "Verne_Company",
+        "key": "Verne Company",
         "tooltip": "Characters affiliated with Verne Company"
       },
       {
@@ -401,12 +401,12 @@ dataSet[dataSetVersion].options = [
       },
       {
         "name": "Witch Ally",
-        "key": "Witch_Ally",
+        "key": "Witch Ally",
         "tooltip": "Characters affiliated with Witch Ally"
       },
       {
         "name": "Witch of Origin",
-        "key": "Witch_of_Origin",
+        "key": "Witch of Origin",
         "tooltip": "Characters affiliated with Witch of Origin"
       }
     ]

@@ -1,4 +1,4 @@
-// Updated converter.js - FIXED VERSION
+// Updated converter.js - FIXED to use exact values as keys
 const fs = require('fs');
 
 const netsuData = JSON.parse(fs.readFileSync('netsu.json', 'utf8'));
@@ -46,9 +46,10 @@ const filteredAffiliations = allAffiliations.filter(affiliation =>
   !allRegions.includes(affiliation) && affiliation !== 'N/A' && affiliation !== 'Unknown'
 );
 
-// Helper to create safe key (for JavaScript object keys)
+// Helper to create safe key (for JavaScript object keys) - REMOVED UNDERSCORE REPLACEMENT
 function createSafeKey(str) {
-  return str.replace(/[^a-zA-Z0-9]/g, '_');
+  // Just return the string as-is for exact matching
+  return str;
 }
 
 const dataSetVersion = "2026-01-09";
@@ -64,7 +65,7 @@ dataSet[dataSetVersion].options = [
     checked: false,
     sub: allRegions.map(region => ({
       name: region,
-      key: createSafeKey(region),
+      key: createSafeKey(region),  // This will now match exactly what's in characterData
       tooltip: `Characters from ${region}`
     }))
   },
@@ -75,7 +76,7 @@ dataSet[dataSetVersion].options = [
     checked: false,
     sub: allWeapons.map(weapon => ({
       name: weapon,
-      key: createSafeKey(weapon),
+      key: createSafeKey(weapon),  // This will now match exactly what's in characterData
       tooltip: `Characters who use ${weapon}`
     }))
   },
@@ -86,7 +87,7 @@ dataSet[dataSetVersion].options = [
     checked: false,
     sub: filteredAffiliations.map(affiliation => ({
       name: affiliation,
-      key: createSafeKey(affiliation),
+      key: createSafeKey(affiliation),  // This will now match exactly what's in characterData
       tooltip: `Characters affiliated with ${affiliation}`
     }))
   },
@@ -120,4 +121,4 @@ console.log(`Processed ${processedData.length} characters.`);
 console.log(`Regions: ${allRegions.length}`);
 console.log(`Weapons: ${allWeapons.length}`);
 console.log(`Affiliations: ${filteredAffiliations.length} (after removing regions)`);
-console.log("\nImportant: Make sure your sorter's filter logic matches keys properly!");
+console.log("\nImportant: Keys now match exactly with character data values!");
